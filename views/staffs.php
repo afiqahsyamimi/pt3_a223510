@@ -51,6 +51,10 @@ ob_start();
                            placeholder="Enter Staff ID"
                            value="<?= isset($astaff) ? htmlspecialchars($astaff['fld_staff_num']) : '' ?>"
                            required>
+                           
+                           <div class="invalid-feedback">
+                                Please enter a Staff ID.
+                            </div>
                 </div>
 
                 <div class="col-md-3">
@@ -66,6 +70,9 @@ ob_start();
                            placeholder="Enter Staff Name"
                            value="<?= isset($astaff) ? htmlspecialchars($astaff['fld_staff_name']) : '' ?>"
                            required>
+                           <div class="invalid-feedback">
+                                Please enter a Staff Name.
+                            </div>
                 </div>
 
                 <div class="col-md-3">
@@ -81,6 +88,10 @@ ob_start();
                            placeholder="Enter Phone Number"
                            value="<?= isset($astaff) ? htmlspecialchars($astaff['fld_staff_phone']) : '' ?>"
                            required>
+
+                           <div class="invalid-feedback">
+                                Please enter a Phone Number.
+                            </div>
                 </div>
 
                 <div class="col-md-3">
@@ -96,6 +107,10 @@ ob_start();
                            placeholder="Enter Email Address"
                            value="<?= isset($astaff) ? htmlspecialchars($astaff['fld_staff_email']) : '' ?>"
                            required>
+
+                           <div class="invalid-feedback">
+                                Please enter a valid Email Address.
+                            </div>
                 </div>
 
             </div>

@@ -47,6 +47,10 @@ ob_start();
                            placeholder="Enter Customer ID"
                            value="<?= isset($acustomer) ? htmlspecialchars($acustomer['fld_customer_num']) : '' ?>"
                            required>
+
+                           <div class="invalid-feedback">
+                                Please enter a Customer ID.
+                            </div>
                 </div>
 
                 <div class="col-md-3">
@@ -62,6 +66,9 @@ ob_start();
                            placeholder="Enter Customer Name"
                            value="<?= isset($acustomer) ? htmlspecialchars($acustomer['fld_customer_name']) : '' ?>"
                            required>
+                           <div class="invalid-feedback">
+                                Please enter a Customer Name.
+                            </div>
                 </div>
 
                 <div class="col-md-3">
@@ -88,6 +95,9 @@ ob_start();
                         </option>
 
                     </select>
+                <div class="invalid-feedback">
+                        Please select a Gender.
+                    </div>
                 </div>
 
                 <div class="col-md-3">
@@ -103,6 +113,10 @@ ob_start();
                            placeholder="Enter Phone Number"
                            value="<?= isset($acustomer) ? htmlspecialchars($acustomer['fld_customer_phone']) : '' ?>"
                            required>
+
+                           <div class="invalid-feedback">
+                                Please enter a Phone Number.
+                            </div>
                 </div>
 
                 <div class="col-md-3">
@@ -117,6 +131,10 @@ ob_start();
                            class="form-control"
                            value="<?= isset($acustomer) ? htmlspecialchars($acustomer['fld_customer_register_date']) : '' ?>"
                            required>
+
+                           <div class="invalid-feedback">
+                                Please select a Register Date.
+                            </div>
                 </div>
 
             </div>
